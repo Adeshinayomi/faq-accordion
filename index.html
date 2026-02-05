@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head role="heading">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link rel="stylesheet" href="css/main.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | FAQ accordion</title>
+  </head>
+  <body class="font-worksans bg-Purple100">
+    <div class="hero w-full h-72"></div>
+    <section class="h-[100vh] bg-Purple100 grid justify-center">
+      <div 
+        class="w-[90%] grid gap-6 bg-White h-fit justify-self-center relative bottom-40 px-6 py-6 rounded-lg md:w-1/2"
+      >
+        <div class="flex gap-5">
+          <img src="assets/images/icon-star.svg" alt="star icon" width="30" height="30"/>
+          <h1 class="text-4xl font-bold">FAQs</h1>
+        </div>
+        <article class="article grid gap-6">
+          <div class="flex justify-between items-center">
+            <h2 class="font-[600] text-lg w-5/6 md:w-6/6">What is Frontend Mentor, and how will it help me?</h2>
+           <button class="btn">
+              <img src="./assets/images/icon-plus.svg" alt="plus icon" class="hidden plus" width="35" height="35"/>
+              <img src="./assets/images/icon-minus.svg" alt="minus-icon" class="minus" width="35" height="35">
+            </button>   
+          </div>
+          <p class="texts text-Purple600 leading-6 text-md">
+            Frontend Mentor offers realistic coding challenges to help
+            developers improve their frontend coding skills with projects in
+            HTML, CSS, and JavaScript. It's suitable for all levels and ideal
+            for portfolio building.
+          </p>
+          <hr>
+        </article>
+        <article class="article grid gap-6">
+          <div class="flex justify-between items-center">
+            <h2 class="font-[600] text-lg w-5/6  md:w-6/6">Is Frontend Mentor free?</h2>
+           <button class="btn">
+              <img src="./assets/images/icon-plus.svg" alt="plus icon" class="plus" width="35" height="35"/>
+              <img src="./assets/images/icon-minus.svg" alt="minus-icon" class="hidden minus" width="35" height="35">
+            </button>   
+          </div>
+          <p class="texts hidden text-Purple600 leading-6 text-md">
+            Yes, Frontend Mentor offers both free and premium coding challenges, with the free 
+            option providing access to a range of projects suitable for all skill levels.
+          </p>
+          <hr>
+        </article>
+        <article class="article grid gap-6">
+          <div class="flex justify-between items-center">
+            <h2 class="font-[600] text-lg w-5/6  md:w-6/6">  Can I use Frontend Mentor projects in my portfolio?</h2>
+           <button class="btn">
+              <img src="./assets/images/icon-plus.svg" alt="plus icon" class="plus" width="35" height="35"/>
+              <img src="./assets/images/icon-minus.svg" alt="minus-icon" class="hidden minus" width="35" height="35">
+            </button>   
+          </div>
+          <p class="texts hidden text-Purple600 leading-6 text-md">
+            Yes, you can use projects completed on Frontend Mentor in your portfolio. It's an excellent
+            way to showcase your skills to potential employers!
+          </p>
+          <hr>
+        </article>
+        <article class="article grid gap-6">
+          <div class="flex justify-between items-center">
+            <h2 class="font-[600] text-lg w-5/6  md:w-6/6">How can I get help if I'm stuck on a Frontend Mentor challenge?</h2>
+            <button class="btn">
+              <img src="./assets/images/icon-plus.svg" alt="plus icon" class="plus" width="35" height="35"/>
+              <img src="./assets/images/icon-minus.svg" alt="minus-icon" class="hidden minus" width="35" height="35">
+            </button>        
+          </div>
+          <p class="texts hidden text-Purple600 leading-6 text-md">
+            The best place to get help is inside Frontend Mentor's Discord community. There's a help 
+            channel where you can ask questions and seek support from other community members.
+          </p>
+        </article>
+      </div>
+      <div class="attribution w-5/6 mx-auto text-center">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">
+        Frontend Mentor
+      </a
+      >.Coded by <a href="#">Adeshina</a>.
+      </div>
+    </section>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
